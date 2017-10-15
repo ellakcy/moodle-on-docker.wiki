@@ -13,11 +13,11 @@ Please have a look on:
 
 2. How do I run the imaves in the repo?
 
-For development ro to test them loccaly in your computer have a look on Readme file. If you want to deploy them have a look there.
+For development ro to test them loccaly in your computer have a look on [Readme](https://github.com/ellakcy/docker-moodle/blob/master/README.md) file. If you want to deploy them have a look [there](https://github.com/ellakcy/docker-moodle/wiki/Deployng-the-moodle-images).
 
 3. How can I run them for production?
 
-Have a look there.
+Have a look [there](https://github.com/ellakcy/docker-moodle/wiki/Deployng-the-moodle-images).
 
 4. How can I scale it?
 
