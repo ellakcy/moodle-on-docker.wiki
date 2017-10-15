@@ -1,4 +1,3 @@
-# Create your own moodle image
 
 The best way to have custom functionality is to extend one of the images we provide. You can do it via:
 
